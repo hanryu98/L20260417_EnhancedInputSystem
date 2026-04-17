@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Work\\L20260417_EnhancedInputSystem\\EnhancedInputSystem\\Source\\EnhancedInputSystem\\EnhancedInputSystem.Build.cs",
+		"C:\\Work\\L20260417_EnhancedInputSystem\\EnhancedInputSystem\\Source\\EnhancedInputSystem.Target.cs",
+		"C:\\Work\\L20260417_EnhancedInputSystem\\EnhancedInputSystem\\Source\\EnhancedInputSystemEditor.Target.cs"
+	],
+	"EngineVersion": "5.7.4"
+}

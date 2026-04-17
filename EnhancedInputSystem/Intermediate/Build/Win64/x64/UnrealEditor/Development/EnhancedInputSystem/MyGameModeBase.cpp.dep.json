@@ -1,0 +1,31 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\work\\l20260417_enhancedinputsystem\\enhancedinputsystem\\source\\enhancedinputsystem\\mygamemodebase.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\work\\l20260417_enhancedinputsystem\\enhancedinputsystem\\intermediate\\build\\win64\\x64\\enhancedinputsystemeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\work\\l20260417_enhancedinputsystem\\enhancedinputsystem\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\enhancedinputsystem\\definitions.enhancedinputsystem.h",
+            "c:\\work\\l20260417_enhancedinputsystem\\enhancedinputsystem\\source\\enhancedinputsystem\\mygamemodebase.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\serverstatreplicator.generated.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamemodebase.generated.h",
+            "c:\\work\\l20260417_enhancedinputsystem\\enhancedinputsystem\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinputsystem\\uht\\mygamemodebase.generated.h",
+            "c:\\work\\l20260417_enhancedinputsystem\\enhancedinputsystem\\source\\enhancedinputsystem\\mypawn.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\inputaction.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\inputmodifiers.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\inputactionvalue.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\inputactionvalue.generated.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\inputmodifiers.generated.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\plugins\\enhancedinput\\source\\enhancedinput\\public\\inputtriggers.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\inputtriggers.generated.h",
+            "c:\\program files\\epic games\\ue_5.7\\engine\\plugins\\enhancedinput\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinput\\uht\\inputaction.generated.h",
+            "c:\\work\\l20260417_enhancedinputsystem\\enhancedinputsystem\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinputsystem\\uht\\mypawn.generated.h",
+            "c:\\work\\l20260417_enhancedinputsystem\\enhancedinputsystem\\source\\enhancedinputsystem\\myplayercontroller.h",
+            "c:\\work\\l20260417_enhancedinputsystem\\enhancedinputsystem\\intermediate\\build\\win64\\unrealeditor\\inc\\enhancedinputsystem\\uht\\myplayercontroller.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

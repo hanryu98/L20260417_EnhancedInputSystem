@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "EnhancedInputSystem",
+			"Path": "..\\Source\\EnhancedInputSystem.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "EnhancedInputSystemEditor",
+			"Path": "..\\Source\\EnhancedInputSystemEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

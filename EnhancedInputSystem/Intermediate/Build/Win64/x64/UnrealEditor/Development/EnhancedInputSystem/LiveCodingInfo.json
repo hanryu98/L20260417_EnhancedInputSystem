@@ -1,0 +1,12 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.EnhancedInputSystem.gen.cpp.obj": [
+			"EnhancedInputSystem.init.gen.cpp.obj",
+			"MyGameModeBase.gen.cpp.obj",
+			"MyPawn.gen.cpp.obj",
+			"MyPlayerController.gen.cpp.obj",
+			"Rocket.gen.cpp.obj"
+		]
+	}
+}
